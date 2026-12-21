@@ -1,11 +1,1 @@
-
-  # Patient Interface Design
-
-  This is a code bundle for Patient Interface Design. The original project is available at https://www.figma.com/design/fAm8b6rbbehP2lKbgHgl5F/Patient-Interface-Design.
-
-  ## Running the code
-
-  Run `npm i` to install the dependencies.
-
-  Run `npm run dev` to start the development server.
-  
+https://l.facebook.com/l.php?u=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1KXzv_LasV0tQwcZe1cYpltIa5V4yZ9L_%2Fview%3Fusp%3Dsharing%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETE0cDR2d3RGM0NPdlBxQnU2c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHyt0epIFPHhuIITJB9EhGhysQnwIDSYvA0Bejc2bC_8ltwgrhnm4E3XWj9Di_aem_Ce83FvT8tAlrkgSxhMT42A&h=AUAyEqvOInbTj5OIyLKnJfA3G2I9J4Z7AYjBuzo314Xd53SlrKJsowoMdMgPlej6L6mckNus4cWoVTioPjIyKUeNYBhx2PspWfRz2TDI-2Miu-QXK8MTcrGZ-BOEFq-7H-Equgqi7v3BqcyhbyLETw)
